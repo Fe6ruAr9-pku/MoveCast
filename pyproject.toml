@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "movecast"
+version = "1.0.0"
+description = "MoveCast: 633-parameter symmetry-constrained dynamical operator for urban mobility under weather extremes"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.1",
+    "scipy>=1.11",
+]
+
+[tool.setuptools.packages.find]
+include = ["movecast*"]
